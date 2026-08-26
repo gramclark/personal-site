@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Portfolio</title>
+<style>
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0a0a0a;
+    color: #e8e8e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  header {
+    margin-bottom: 56px;
+  }
+
+  header h1 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #f2f2f2;
+    margin: 0;
+  }
+
+  .gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  .photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+  }
+
+  figcaption {
+    margin-top: 20px;
+    color: #b8b8b8;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 65ch;
+  }
+
+  figcaption .location {
+    display: block;
+    color: #888;
+    font-size: 0.8rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    margin-top: 12px;
+  }
+
+  @media (max-width: 600px) {
+    main {
+      padding: 32px 16px 56px;
+    }
+    header {
+      margin-bottom: 36px;
+    }
+    .gallery {
+      gap: 48px;
+    }
+    figcaption {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Photographs</h1>
+  </header>
+
+  <div class="gallery">
+
+    <figure>
+      <img class="photo" src="images/dharavi-fish-market.jpg" alt="A woman carries stacked baskets of fresh fish on her head through a narrow lane in Dharavi, with another woman carrying an empty basket walking ahead.">
+      <figcaption>
+        A fisherwoman carries the day's catch through Dharavi, a community whose livelihood is threatened by a proposed waterfront waterpark.
+        <span class="location">Dharavi, Mumbai</span>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img class="photo" src="images/obama-cape-town.jpg" alt="Barack Obama speaking from a podium to a packed hall, with American and South African flags lining a balcony above the audience.">
+      <figcaption>
+        President Obama addresses a packed hall beneath alternating American and South African flags.
+        <span class="location">Cape Town, South Africa</span>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img class="photo" src="images/nate-silver-ona.jpg" alt="Nate Silver speaking on stage next to a large projection screen showing a close-up of himself mid-sentence.">
+      <figcaption>
+        Nate Silver speaks on stage beside his own larger-than-life projection.
+        <span class="location">ONA Conference, Atlanta</span>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img class="photo" src="images/bob-weir-hollywood-bowl.jpg" alt="Bob Weir of the Grateful Dead performing on stage, lit in red, with a focused expression.">
+      <figcaption>
+        Bob Weir performs under a wash of red stage light.
+        <span class="location">Hollywood Bowl, Los Angeles</span>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img class="photo" src="images/kendrick-lamar-sxsw.jpg" alt="Kendrick Lamar performing with a microphone close to his face, backlit by pink and purple stage lights.">
+      <figcaption>
+        Kendrick Lamar performs, backlit by a haze of pink and violet stage lights.
+        <span class="location">SXSW, Austin</span>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img class="photo" src="images/lincoln-riley-holiday-bowl.jpg" alt="Lincoln Riley, drenched in eggnog, laughing surrounded by USC players, coaches, and camera crews after a win.">
+      <figcaption>
+        Lincoln Riley laughs it off after getting drenched in eggnog following USC's win.
+        <span class="location">2023 Holiday Bowl, San Diego</span>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img class="photo" src="images/sgdq-earthbound-finish.jpg" alt="A speedrunner wearing a headset glances back at the camera while seated among a row of televisions showing static, moments after finishing a marathon speedrun.">
+      <figcaption>
+        Speedrunner Timothy "Ultimoice" Braun glances back moments after finishing Earthbound to close out Summer Games Done Quick 2017.
+        <span class="location">Minneapolis, Minnesota</span>
+      </figcaption>
+    </figure>
+
+  </div>
+
+</main>
+</body>
+</html>
