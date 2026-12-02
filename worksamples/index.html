@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Work Samples</title>
+<style>
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0a0a0a;
+    color: #e8e8e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  header {
+    margin-bottom: 48px;
+  }
+
+  h1 {
+    margin: 0 0 12px;
+    color: #f2f2f2;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  header p {
+    margin: 0;
+    color: #888;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  .samples {
+    display: grid;
+    gap: 56px;
+  }
+
+  .video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #161616;
+  }
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  figcaption {
+    margin-top: 18px;
+    color: #888;
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  a {
+    color: #d8d8d8;
+    text-underline-offset: 3px;
+  }
+
+  a:hover {
+    color: #fff;
+  }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid #262626;
+    color: #666;
+    font-size: 0.8rem;
+  }
+
+  @media (max-width: 600px) {
+    main {
+      padding: 32px 16px 56px;
+    }
+
+    header {
+      margin-bottom: 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Work Samples</h1>
+    <p>A selection of video work. Videos may ask for a password.</p>
+  </header>
+
+  <div class="samples">
+    <figure>
+      <div class="video">
+        <iframe
+          src="https://player.vimeo.com/video/1252156778"
+          title="Video work sample 1"
+          allow="autoplay; fullscreen; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <figcaption>
+        If the embedded player doesn’t load, <a href="https://vimeo.com/1252156778" target="_blank" rel="noopener noreferrer">watch the video on Vimeo</a>.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="video">
+        <iframe
+          src="https://player.vimeo.com/video/1252159445"
+          title="Video work sample 2"
+          allow="autoplay; fullscreen; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <figcaption>
+        If the embedded player doesn’t load, <a href="https://vimeo.com/1252159445" target="_blank" rel="noopener noreferrer">watch the video on Vimeo</a>.
+      </figcaption>
+    </figure>
+  </div>
+
+  <footer>
+    <a href="/">Back to portfolio</a>
+  </footer>
+</main>
+</body>
+</html>
